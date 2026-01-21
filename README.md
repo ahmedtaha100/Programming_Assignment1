@@ -1,4 +1,3 @@
-```markdown
 # Closest Pairs Algorithm
 
 ## Overview
@@ -81,4 +80,3 @@ Running `test_closest_pairs.py` produces:
 ## Algorithm Performance
 - Time Complexity: O(n² log n)
 - Space Complexity: O(n²)
-```
